@@ -1,0 +1,1 @@
+自定义好的extension要放到C:\Users\37241\anaconda3\Lib\site-packages下才能够生效，而自定义的主题放在source文件夹下即可。
