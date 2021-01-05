@@ -1,0 +1,1 @@
+sphinx 发布latex以后转pdf,使用pandoc失效，但是修改conf.py，添加language="zh_CN",再使用命令make latexpdf即可成功
